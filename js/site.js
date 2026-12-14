@@ -15,7 +15,7 @@
      Aqui só cuidamos do seletor e do endereço ?tema=natal|ano-novo|normal.
   ------------------------------------------------------------------ */
   var NOMES = { 'natal': 'Natal', 'ano-novo': 'Ano Novo', 'normal': 'Normal' };
-  var COR_DO_NAVEGADOR = { 'natal': '#B5122E', 'ano-novo': '#3A1530', 'normal': '#DC0787' };
+  var COR_DO_NAVEGADOR = { 'natal': '#4A0A17', 'ano-novo': '#110A22', 'normal': '#FFF4F6' };
 
   var previa = $('[data-previa]');
   var previaBotao = previa && $('.previa__botao', previa);
@@ -63,6 +63,13 @@
       if (e.key === 'Escape' && !previaOpcoes.hidden) { abrirPrevia(false); previaBotao.focus(); }
     });
   }
+
+  // Ano que vai chegar (aparece na versão de Ano Novo), pelo calendário de São Paulo
+  var anoQueVem = new Date().getFullYear() + 1;
+  try {
+    anoQueVem = parseInt(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', year: 'numeric' }).format(new Date()), 10) + 1;
+  } catch (e) { /* usa o relógio do aparelho */ }
+  $$('[data-ano]').forEach(function (el) { el.textContent = anoQueVem; });
 
   /* ------------------------------------------------------------------
      2. Aberto ou fechado agora (horário de Brasília)
