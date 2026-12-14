@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cheirinho Bom | Clínica Veterinária e Pet Shop em Francisco Morato</title>
+<meta name="description" content="Clínica veterinária e pet shop no Centro de Francisco Morato/SP: consultas, vacinas, exames, castração, banho e tosa e Taxi Dog. Chame no WhatsApp: (11) 95219-1883.">
+<!-- ESBOÇO: fora do Google até a aprovação do cliente. Apague a linha abaixo ao publicar no endereço definitivo. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://lyleproject.github.io/cheirinho-bom-esboco/">
+<meta name="theme-color" content="#DC0787">
+
+<!-- Prévia do link (WhatsApp, Facebook etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Cheirinho Bom">
+<meta property="og:title" content="Cheirinho Bom | Clínica Veterinária e Pet Shop em Francisco Morato">
+<meta property="og:description" content="Consultas, vacinas, exames e banho e tosa no mesmo lugar, com o carinho que seu pet merece. Chame no WhatsApp.">
+<meta property="og:url" content="https://lyleproject.github.io/cheirinho-bom-esboco/">
+<meta property="og:image" content="https://lyleproject.github.io/cheirinho-bom-esboco/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cheirinho Bom, clínica veterinária e pet shop em Francisco Morato">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Decide a decoração da época antes de desenhar a página (evita "piscar") -->
+<script>
+(function () {
+  var raiz = document.documentElement, tema = null;
+  try {
+    var p = new URLSearchParams(location.search).get('tema');
+    if (p) {
+      p = p.toLowerCase().replace(/[_\s]/g, '-');
+      if (p === 'anonovo') p = 'ano-novo';
+      if (p === 'natal' || p === 'ano-novo' || p === 'normal') tema = p;
+    }
+  } catch (e) {}
+  if (!tema) {
+    var agora = new Date(), mes = agora.getMonth() + 1, dia = agora.getDate();
+    try {
+      new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', month: 'numeric', day: 'numeric' })
+        .formatToParts(agora).forEach(function (x) {
+          if (x.type === 'month') mes = +x.value;
+          if (x.type === 'day') dia = +x.value;
+        });
+    } catch (e) {}
+    // Natal: 20/11 a 25/12 · Ano Novo: 26/12 a 31/12 · Normal: resto do ano
+    tema = ((mes === 11 && dia >= 20) || (mes === 12 && dia <= 25)) ? 'natal'
+         : (mes === 12 && dia >= 26) ? 'ano-novo' : 'normal';
+  }
+  raiz.setAttribute('data-tema', tema);
+})();
+</script>
+
+<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-recepcao.webp" type="image/webp" media="(max-width: 759px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-exames.webp" type="image/webp" media="(min-width: 760px)" fetchpriority="high">
+<link rel="stylesheet" href="css/estilo.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VeterinaryCare",
+  "name": "Clínica Veterinária e Pet Shop Cheirinho Bom",
+  "alternateName": "Cheirinho Bom",
+  "description": "Clínica veterinária e pet shop no Centro de Francisco Morato/SP, com consultas, vacinas, exames, castração, banho e tosa e Taxi Dog.",
+  "url": "https://lyleproject.github.io/cheirinho-bom-esboco/",
+  "image": "https://lyleproject.github.io/cheirinho-bom-esboco/og.jpg",
+  "telephone": "+55-11-95219-1883",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Virgílio Martins de Oliveira, 405 - Centro",
+    "addressLocality": "Francisco Morato",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "areaServed": { "@type": "City", "name": "Francisco Morato" },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+55-11-95219-1883",
+    "contactType": "customer service",
+    "availableLanguage": "Portuguese"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- Ícones (desenhados uma vez, usados em toda a página) -->
+<svg class="so-leitor" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <symbol id="i-estetoscopio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></g></symbol>
+    <symbol id="i-seringa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></g></symbol>
+    <symbol id="i-frasco" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></g></symbol>
+    <symbol id="i-cruz" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h4a1 1 0 0 1 1 1v4a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-4a1 1 0 0 1 1-1h4a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-4a1 1 0 0 1-1-1V4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4a1 1 0 0 1-1 1z"/></g></symbol>
+    <symbol id="i-comprimido" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></g></symbol>
+    <symbol id="i-tesoura" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></g></symbol>
+    <symbol id="i-osso" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></g></symbol>
+    <symbol id="i-sacola" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></g></symbol>
+    <symbol id="i-carro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></symbol>
+    <symbol id="i-balao" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="m12 6.4 1.1 2.2 2.4.4-1.7 1.7.4 2.4-2.2-1.1-2.2 1.1.4-2.4L8.5 9l2.4-.4z"/></g></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+    <symbol id="i-pino" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-rota" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 19-9-9 19-2-8-8-2z"/></g></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></g></symbol>
+    <symbol id="i-seta-esq" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></g></symbol>
+    <symbol id="i-fechar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></g></symbol>
+    <symbol id="i-arrastar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5"/><path d="m15 7 5 5-5 5"/></g></symbol>
+    <symbol id="i-pata" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="5.4" cy="10.2" rx="2" ry="2.6"/><ellipse cx="9.4" cy="5.6" rx="2" ry="2.7"/><ellipse cx="14.6" cy="5.6" rx="2" ry="2.7"/><ellipse cx="18.6" cy="10.2" rx="2" ry="2.6"/><path d="M12 11c-2.8 0-5.5 3-5.5 5.8 0 1.9 1.4 2.9 3 2.9 1 0 1.6-.5 2.5-.5s1.5.5 2.5.5c1.6 0 3-1 3-2.9C17.500 14 14.800 11 12 11z"/></g></symbol>
+    <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.180 3.250L7 14.140 2 9.270l6.910-1.010L12 2z"/></symbol>
+    <symbol id="i-brilho" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.8 7 5 11.200 12 12-7 .800-11.200 5-12 12-.800-7-5-11.200-12-12 7-.800 11.200-5 12-12z"/></symbol>
+    <symbol id="i-presente" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.500 8a2.500 2.500 0 0 1 0-5C10 3 12 8 12 8s2-5 4.500-5a2.500 2.500 0 0 1 0 5"/></g></symbol>
+    <symbol id="i-fogos" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M12 17v4"/><path d="M3 12h4"/><path d="M17 12h4"/><path d="m5.600 5.600 2.800 2.800"/><path d="m15.600 15.600 2.800 2.800"/><path d="m18.400 5.600-2.800 2.800"/><path d="m8.400 15.600-2.800 2.800"/><circle cx="12" cy="12" r="1.200" fill="currentColor"/></g></symbol>
+    <symbol id="i-estrelas5" viewBox="0 0 120 24"><g fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.180 3.250L7 14.140 2 9.270l6.910-1.010L12 2z"/><path transform="translate(24)" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.180 3.250L7 14.140 2 9.270l6.910-1.010L12 2z"/><path transform="translate(48)" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.180 3.250L7 14.140 2 9.270l6.910-1.010L12 2z"/><path transform="translate(72)" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.180 3.250L7 14.140 2 9.270l6.910-1.010L12 2z"/><path transform="translate(96)" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.180 3.250L7 14.140 2 9.270l6.910-1.010L12 2z"/></g></symbol>
+  </defs>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Faixa da época (só aparece no Natal e no Ano Novo) -->
+<div class="faixa faixa--natal so-natal">
+  <svg aria-hidden="true"><use href="#i-estrela"/></svg>
+  <p>Feliz Natal da família Cheirinho Bom</p>
+  <svg aria-hidden="true"><use href="#i-estrela"/></svg>
+</div>
+<div class="luzes so-natal" aria-hidden="true"></div>
+<div class="faixa faixa--ano-novo so-ano-novo">
+  <svg aria-hidden="true"><use href="#i-brilho"/></svg>
+  <p>Feliz Ano Novo da família Cheirinho Bom</p>
+  <svg aria-hidden="true"><use href="#i-brilho"/></svg>
+</div>
+
+<header class="topo">
+  <div class="container topo__linha">
+    <a class="marca" href="#inicio" aria-label="Cheirinho Bom: voltar ao início">
+      <span class="marca__logo">
+        <picture>
+          <source type="image/webp" srcset="img/logo-cb.webp">
+          <img src="img/logo-cb.png" alt="" width="168" height="201">
+        </picture>
+        <svg class="gorro so-natal" viewBox="0 0 64 52" aria-hidden="true">
+          <path d="M9 38C9 20 22 5 38 5c10 0 18 6 21 17-5-4-10-4-14-1 4 5 6 11 6 17z" fill="#C8102E"/>
+          <path d="M9 38C9 20 22 5 38 5c3 0 6 .6 8.600 1.800C34 9 22 20 20 38z" fill="#E0284A" opacity=".55"/>
+          <circle cx="59" cy="24" r="5" fill="#fff"/>
+          <rect x="3" y="35" width="52" height="12" rx="6" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="marca__texto">
+        <strong>Cheirinho Bom</strong>
+        <small>Clínica Veterinária e Pet Shop</small>
+      </span>
+    </a>
+
+    <nav class="menu" aria-label="Seções do site">
+      <a href="#servicos">Serviços</a>
+      <a href="#antes-e-depois">Banho e tosa</a>
+      <a href="#estrutura">Estrutura</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#depoimentos">Depoimentos</a>
+    </nav>
+
+    <a class="status" href="#horarios" data-status>
+      <span class="status__ponto" aria-hidden="true"></span>
+      <span><span data-status-texto>Ver horários</span><span class="status__extra" data-status-extra></span></span>
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- 1. Topo -->
+  <section class="hero" id="inicio">
+    <picture class="hero__foto">
+      <source media="(min-width: 760px)" type="image/webp" srcset="img/hero-exames.webp" width="1600" height="1000">
+      <source media="(min-width: 760px)" srcset="img/hero-exames.jpg" width="1600" height="1000">
+      <source type="image/webp" srcset="img/hero-recepcao.webp">
+      <img src="img/hero-recepcao.jpg" alt="Interior da clínica Cheirinho Bom, em Francisco Morato" width="900" height="1160" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="hero__veu" aria-hidden="true"></div>
+    <div class="hero__enfeites" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <div class="container hero__conteudo">
+      <p class="hero__local">
+        <svg aria-hidden="true"><use href="#i-pino"/></svg>
+        Centro de Francisco Morato/SP
+      </p>
+      <h1>Clínica veterinária e pet shop em <span class="destaque">Francisco Morato</span></h1>
+      <p class="hero__sub">Consultas, vacinas, exames e banho e tosa no mesmo lugar, com o carinho que seu pet merece.</p>
+
+      <div class="hero__botoes">
+        <a class="btn btn--principal" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cheirinho%20Bom%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn--secundario" href="#horarios">
+          <svg aria-hidden="true"><use href="#i-relogio"/></svg>
+          Ver horários
+        </a>
+      </div>
+
+      <!-- Chamada de Natal -->
+      <a class="epoca so-natal" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20o%20banho%20e%20tosa%20de%20Natal." target="_blank" rel="noopener">
+        <span class="epoca__icone"><svg aria-hidden="true"><use href="#i-presente"/></svg></span>
+        <span class="epoca__texto">
+          <strong>Deixe seu pet cheiroso para as festas: agende o banho e tosa de Natal</strong>
+          <span class="epoca__acao">Agendar pelo WhatsApp <svg aria-hidden="true"><use href="#i-seta"/></svg></span>
+        </span>
+      </a>
+
+      <!-- Lembrete de Ano Novo -->
+      <a class="epoca so-ano-novo" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site.%20Meu%20pet%20tem%20medo%20de%20fogos%20e%20gostaria%20de%20falar%20com%20a%20equipe." target="_blank" rel="noopener">
+        <span class="epoca__icone"><svg aria-hidden="true"><use href="#i-fogos"/></svg></span>
+        <span class="epoca__texto">
+          <strong>Seu pet tem medo de fogos? Fale com a nossa equipe</strong>
+          <span class="epoca__acao">Chamar no WhatsApp <svg aria-hidden="true"><use href="#i-seta"/></svg></span>
+        </span>
+      </a>
+
+      <!-- Resto do ano: uma frase de cliente -->
+      <figure class="hero__frase so-normal">
+        <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+        <blockquote>“Único lugar em que confio levar meu pet.”</blockquote>
+        <figcaption>Avaliação no Google</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. Faixa de confiança -->
+  <section class="confianca" aria-label="Por que confiar na Cheirinho Bom">
+    <ul class="container confianca__lista">
+      <li>
+        <span class="confianca__icone"><svg aria-hidden="true"><use href="#i-balao"/></svg></span>
+        <span>Cerca de 300 avaliações no Google</span>
+      </li>
+      <li>
+        <span class="confianca__icone"><svg aria-hidden="true"><use href="#i-frasco"/></svg></span>
+        <span>Exames com resultado rápido</span>
+      </li>
+      <li>
+        <span class="confianca__icone"><svg aria-hidden="true"><use href="#i-tesoura"/></svg></span>
+        <span>Banho e tosa caprichado</span>
+      </li>
+      <li>
+        <span class="confianca__icone"><svg aria-hidden="true"><use href="#i-carro"/></svg></span>
+        <span>Taxi Dog</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 3. Serviços -->
+  <section class="secao" id="servicos">
+    <div class="container">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Serviços</p>
+        <h2>Tudo o que seu pet precisa, no mesmo lugar</h2>
+        <p class="cabecalho__texto">Veterinário em Francisco Morato para as consultas e os cuidados do dia a dia, e pet shop com banho e tosa para deixar seu companheiro cheiroso. Toque em um serviço para falar com a gente pelo WhatsApp.</p>
+      </div>
+
+      <div class="blocos">
+        <article class="bloco bloco--clinica" data-anima>
+          <header class="bloco__topo">
+            <span class="bloco__selo"><svg aria-hidden="true"><use href="#i-cruz"/></svg></span>
+            <h3>Clínica veterinária</h3>
+          </header>
+          <ul class="cartoes">
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-estetoscopio"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Consultas</strong>
+                  <span>Atendimento com calma e explicações claras sobre a saúde do seu pet.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar consulta</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20saber%20sobre%20as%20vacinas%20para%20o%20meu%20pet." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-seringa"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Vacinas</strong>
+                  <span>Vacinação para cães e gatos. Tire suas dúvidas com a gente.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Perguntar sobre vacinas</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20saber%20sobre%20os%20exames." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-frasco"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Exames</strong>
+                  <span>Exames feitos na própria clínica, com resultado rápido.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Perguntar sobre exames</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20consultar%20as%20condi%C3%A7%C3%B5es%20para%20castra%C3%A7%C3%A3o." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-cruz"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Castração</strong>
+                  <span>Consulte condições pelo WhatsApp.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Consultar condições</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20saber%20sobre%20medicamentos." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-comprimido"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Medicamentos</strong>
+                  <span>Medicamentos veterinários, com a orientação da nossa equipe.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Perguntar sobre medicamentos</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </article>
+
+        <article class="bloco bloco--petshop" data-anima>
+          <header class="bloco__topo">
+            <span class="bloco__selo"><svg aria-hidden="true"><use href="#i-pata"/></svg></span>
+            <h3>Pet shop</h3>
+          </header>
+          <ul class="cartoes">
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20banho%20e%20tosa." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-tesoura"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Banho e tosa</strong>
+                  <span>Seu pet volta limpinho, cheiroso e enfeitado.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Agendar banho e tosa</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20saber%20sobre%20os%20acess%C3%B3rios." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-osso"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Acessórios</strong>
+                  <span>Acessórios para o dia a dia do seu pet.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Perguntar sobre acessórios</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20saber%20sobre%20os%20produtos%20da%20loja." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-sacola"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Loja</strong>
+                  <span>Uma loja com muitos produtos para cães e gatos.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Perguntar sobre produtos</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="cartao" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20saber%20como%20funciona%20o%20Taxi%20Dog." target="_blank" rel="noopener">
+                <span class="cartao__icone"><svg aria-hidden="true"><use href="#i-carro"/></svg></span>
+                <span class="cartao__texto">
+                  <strong>Taxi Dog</strong>
+                  <span>Leva e traz: buscamos seu pet e levamos de volta para casa.</span>
+                  <span class="cartao__acao"><svg aria-hidden="true"><use href="#i-whats"/></svg>Chamar o Taxi Dog</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Antes e depois -->
+  <section class="secao secao--rosa" id="antes-e-depois">
+    <div class="container antes-depois">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Banho e tosa</p>
+        <h2>Antes e depois do banho e tosa</h2>
+        <p class="cabecalho__texto">Banho e tosa em Francisco Morato, feito com capricho e carinho. Arraste a linha para os lados e veja a diferença.</p>
+        <a class="btn btn--principal so-telas-grandes" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20banho%20e%20tosa." target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg>
+          Agendar banho e tosa
+        </a>
+      </div>
+
+      <div class="comparador-area" data-anima>
+        <div class="comparador" data-comparador style="--pos: 50%">
+          <div class="comparador__depois">
+            <picture>
+              <source type="image/webp" srcset="img/depois-shih-tzu.webp">
+              <img src="img/depois-shih-tzu.jpg" alt="Shih-tzu depois do banho e tosa, com o pelo aparado e lacinhos verdes nas orelhas" width="576" height="934" loading="lazy" decoding="async" draggable="false">
+            </picture>
+            <span class="comparador__etiqueta comparador__etiqueta--depois">Depois</span>
+          </div>
+          <div class="comparador__antes">
+            <picture>
+              <source type="image/webp" srcset="img/antes-shih-tzu.webp">
+              <img src="img/antes-shih-tzu.jpg" alt="Shih-tzu antes do banho e tosa, com o pelo comprido cobrindo os olhos" width="576" height="934" loading="lazy" decoding="async" draggable="false">
+            </picture>
+            <span class="comparador__etiqueta comparador__etiqueta--antes">Antes</span>
+          </div>
+          <div class="comparador__linha">
+            <button class="comparador__pega" type="button" role="slider" aria-label="Comparar antes e depois" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Metade antes, metade depois">
+              <svg aria-hidden="true"><use href="#i-arrastar"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="comparador__dica">
+          <svg aria-hidden="true"><use href="#i-arrastar"/></svg>
+          Arraste para comparar
+        </p>
+        <a class="btn btn--principal so-telas-pequenas" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20banho%20e%20tosa." target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg>
+          Agendar banho e tosa
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Nossa estrutura -->
+  <section class="secao" id="estrutura">
+    <div class="container">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Por dentro da clínica</p>
+        <h2>Nossa estrutura</h2>
+        <p class="cabecalho__texto">Consultório, sala de exames, recepção e área de banho e tosa: tudo no mesmo endereço, no Centro de Francisco Morato.</p>
+      </div>
+    </div>
+
+    <div class="carrossel carrossel--fotos" data-carrossel data-anima>
+      <ul class="carrossel__trilho galeria" data-trilho tabindex="0" aria-label="Fotos da estrutura e da equipe">
+        <li>
+          <a class="foto" href="img/est-sala-exames-g.jpg" data-lb="estrutura" data-webp="img/est-sala-exames-g.webp" data-w="1400" data-h="1050" data-legenda="Sala de exames">
+            <picture>
+              <source type="image/webp" srcset="img/est-sala-exames-card.webp">
+              <img src="img/est-sala-exames-card.jpg" alt="Sala de exames da clínica, com equipamentos de laboratório sobre a bancada" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Sala de exames</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-consultorio-g.jpg" data-lb="estrutura" data-webp="img/est-consultorio-g.webp" data-w="1050" data-h="1400" data-legenda="Consultório">
+            <picture>
+              <source type="image/webp" srcset="img/est-consultorio-card.webp">
+              <img src="img/est-consultorio-card.jpg" alt="Consultório com mesa de atendimento em aço inox e parede cor-de-rosa" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Consultório</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-chow-chow-g.jpg" data-lb="estrutura" data-webp="img/est-chow-chow-g.webp" data-w="720" data-h="900" data-legenda="Carinho em cada atendimento">
+            <picture>
+              <source type="image/webp" srcset="img/est-chow-chow-card.webp">
+              <img src="img/est-chow-chow-card.jpg" alt="Foto em preto e branco de uma profissional da equipe sorrindo ao lado de um chow-chow" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Carinho em cada atendimento</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-recepcao-g.jpg" data-lb="estrutura" data-webp="img/est-recepcao-g.webp" data-w="1083" data-h="1400" data-legenda="Recepção">
+            <picture>
+              <source type="image/webp" srcset="img/est-recepcao-card.webp">
+              <img src="img/est-recepcao-card.jpg" alt="Recepção com prateleiras cor-de-rosa e um quadro colorido de cachorro na parede" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Recepção</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-banho-e-tosa-g.jpg" data-lb="estrutura" data-webp="img/est-banho-e-tosa-g.webp" data-w="720" data-h="720" data-legenda="Área de banho e tosa">
+            <picture>
+              <source type="image/webp" srcset="img/est-banho-e-tosa-card.webp">
+              <img src="img/est-banho-e-tosa-card.jpg" alt="Área de banho e tosa com três mesas de tosa" width="576" height="720" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Área de banho e tosa</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-consulta-na-mesa-g.jpg" data-lb="estrutura" data-webp="img/est-consulta-na-mesa-g.webp" data-w="788" data-h="1400" data-legenda="Cuidado com os filhotes">
+            <picture>
+              <source type="image/webp" srcset="img/est-consulta-na-mesa-card.webp">
+              <img src="img/est-consulta-na-mesa-card.jpg" alt="Filhote de shih-tzu recebendo uma aplicação na mesa de atendimento" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Cuidado com os filhotes</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-panoramica-g.jpg" data-lb="estrutura" data-webp="img/est-panoramica-g.webp" data-w="1400" data-h="700" data-legenda="Equipamentos para exames">
+            <picture>
+              <source type="image/webp" srcset="img/est-panoramica-card.webp">
+              <img src="img/est-panoramica-card.jpg" alt="Vista ampla da sala de exames, com bancadas e equipamentos" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Equipamentos para exames</span>
+          </a>
+        </li>
+        <li>
+          <a class="foto" href="img/est-sao-bernardos-g.jpg" data-lb="estrutura" data-webp="img/est-sao-bernardos-g.webp" data-w="1400" data-h="788" data-legenda="Do pequeno ao gigante">
+            <picture>
+              <source type="image/webp" srcset="img/est-sao-bernardos-card.webp">
+              <img src="img/est-sao-bernardos-card.jpg" alt="Dois cães são-bernardos recebendo carinho durante o atendimento" width="640" height="800" loading="lazy" decoding="async">
+            </picture>
+            <span class="foto__legenda">Do pequeno ao gigante</span>
+          </a>
+        </li>
+      </ul>
+      <div class="carrossel__controles">
+        <button class="carrossel__seta" type="button" data-anterior aria-label="Fotos anteriores"><svg aria-hidden="true"><use href="#i-seta-esq"/></svg></button>
+        <div class="carrossel__pontos" data-pontos aria-hidden="true"></div>
+        <button class="carrossel__seta" type="button" data-proximo aria-label="Próximas fotos"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Pets -->
+  <section class="secao secao--rosa" id="pets">
+    <div class="container">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Galeria</p>
+        <h2>Pets que passaram por aqui</h2>
+        <p class="cabecalho__texto">Alguns dos nossos clientes de quatro patas, de banho tomado. Toque em uma foto para ampliar.</p>
+      </div>
+
+      <ul class="pets" data-anima>
+        <li><a class="pet" href="img/pet-06-g.jpg" data-lb="pets" data-webp="img/pet-06-g.webp" data-w="1200" data-h="900"><picture><source type="image/webp" srcset="img/pet-06-mini.webp"><img src="img/pet-06-mini.jpg" alt="Shih-tzu branco com lacinho amarelo e azul na cabeça, sobre a mesa de tosa" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-05-g.jpg" data-lb="pets" data-webp="img/pet-05-g.webp" data-w="630" data-h="1400"><picture><source type="image/webp" srcset="img/pet-05-mini.webp"><img src="img/pet-05-mini.jpg" alt="Cachorro de pelo caramelo e branco com gravata azul de âncora, em frente a uma casinha" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-02-g.jpg" data-lb="pets" data-webp="img/pet-02-g.webp" data-w="630" data-h="1400"><picture><source type="image/webp" srcset="img/pet-02-mini.webp"><img src="img/pet-02-mini.jpg" alt="Spitz alemão de pelo caramelo, de boca aberta, como se estivesse sorrindo" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-10-g.jpg" data-lb="pets" data-webp="img/pet-10-g.webp" data-w="1050" data-h="1400"><picture><source type="image/webp" srcset="img/pet-10-mini.webp"><img src="img/pet-10-mini.jpg" alt="Shih-tzu com as orelhas escovadas e gravata azul de ossinhos" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-08-g.jpg" data-lb="pets" data-webp="img/pet-08-g.webp" data-w="1200" data-h="900"><picture><source type="image/webp" srcset="img/pet-08-mini.webp"><img src="img/pet-08-mini.jpg" alt="Shih-tzu caramelo e branco, de banho tomado, sobre a mesa de tosa" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-01-g.jpg" data-lb="pets" data-webp="img/pet-01-g.webp" data-w="720" data-h="1280"><picture><source type="image/webp" srcset="img/pet-01-mini.webp"><img src="img/pet-01-mini.jpg" alt="Cachorro de pelo branco e cinza posando em um cenário de festa junina" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-03-g.jpg" data-lb="pets" data-webp="img/pet-03-g.webp" data-w="1050" data-h="1400"><picture><source type="image/webp" srcset="img/pet-03-mini.webp"><img src="img/pet-03-mini.jpg" alt="Shih-tzu de pelo claro deitado em um piso xadrez preto e branco" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-07-g.jpg" data-lb="pets" data-webp="img/pet-07-g.webp" data-w="668" data-h="720"><picture><source type="image/webp" srcset="img/pet-07-mini.webp"><img src="img/pet-07-mini.jpg" alt="Shih-tzu recebendo os retoques finais da tosa com tesoura" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-04-g.jpg" data-lb="pets" data-webp="img/pet-04-g.webp" data-w="1050" data-h="1400"><picture><source type="image/webp" srcset="img/pet-04-mini.webp"><img src="img/pet-04-mini.jpg" alt="Cachorro de pelo escuro e encaracolado olhando de pertinho para a câmera" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+        <li><a class="pet" href="img/pet-09-g.jpg" data-lb="pets" data-webp="img/pet-09-g.webp" data-w="1050" data-h="1400"><picture><source type="image/webp" srcset="img/pet-09-mini.webp"><img src="img/pet-09-mini.jpg" alt="Shih-tzu de pelo claro deitado no chão, olhando para cima" width="480" height="480" loading="lazy" decoding="async"></picture></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Equipe -->
+  <section class="secao" id="equipe">
+    <div class="container equipe">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Equipe</p>
+        <h2>Dra. Silvana e equipe</h2>
+        <p class="cabecalho__texto">Aqui, quem cuida do seu pet tem nome. As veterinárias da Cheirinho Bom aparecem o tempo todo nas avaliações dos clientes no Google.</p>
+      </div>
+
+      <div class="equipe__corpo">
+        <ul class="equipe__lista" data-anima>
+          <li>
+            <span class="equipe__icone"><svg aria-hidden="true"><use href="#i-estetoscopio"/></svg></span>
+            <span><strong>Dra. Silvana</strong><small>Veterinária</small></span>
+          </li>
+          <li>
+            <span class="equipe__icone"><svg aria-hidden="true"><use href="#i-estetoscopio"/></svg></span>
+            <span><strong>Dra. Ana Caroline</strong><small>Veterinária</small></span>
+          </li>
+          <li>
+            <span class="equipe__icone"><svg aria-hidden="true"><use href="#i-estetoscopio"/></svg></span>
+            <span><strong>Dra. Amanda</strong><small>Veterinária</small></span>
+          </li>
+          <li>
+            <span class="equipe__icone"><svg aria-hidden="true"><use href="#i-estetoscopio"/></svg></span>
+            <span><strong>Dra. Bruna</strong><small>Veterinária</small></span>
+          </li>
+        </ul>
+
+        <div class="equipe__lado" data-anima>
+          <figure class="citacao">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Fui com minha gatinha na clínica [...] a vet Dra. Amanda cuidou muito bem do meu animal.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+          <p class="equipe__nota">Na recepção, na loja e no banho e tosa, você e seu pet também são recebidos por uma equipe simpática e atenciosa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Depoimentos -->
+  <section class="secao secao--rosa" id="depoimentos">
+    <div class="container">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Depoimentos</p>
+        <h2>O que os clientes dizem</h2>
+        <p class="cabecalho__texto">Palavras de quem confia seus bichinhos à Cheirinho Bom.</p>
+      </div>
+    </div>
+
+    <div class="carrossel carrossel--depoimentos" data-carrossel data-anima>
+      <ul class="carrossel__trilho" data-trilho tabindex="0" aria-label="Depoimentos de clientes">
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Dra. Silvana é a melhor veterinária que já conheci: ama os animais e sabe cuidar deles como ninguém. Preço mais do que justo. Saio da zona norte de SP para ir até lá e não troco.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Faz 7 anos que minhas cachorras tomam banho e só tenho elogios. Elas amam esse lugar!”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Fui a primeira vez na clínica com a minha cachorra Kitty [...] As doutoras são muito boas, me ajudaram a me acalmar e explicaram tudo com clareza. Atendimento maravilhoso, valores acessíveis.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Cuidaram do meu gato com muito carinho, fizeram o exame na hora, preço dos exames bem mais em conta.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Conheci a clínica por indicação, e antes disso tinha muita dificuldade em encontrar uma clínica veterinária de confiança. Desde então, meu cachorro Nilson é paciente da unidade. [...] em especial a Dra. Silvana e a Dra. Ana Caroline.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Meus cãezinhos voltam enfeitados e bem cheirosos.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“Muito grata à Dra. Bruna, que salvou meu gatinho que estava com falta de ar [...] graças a ela meu bebê voltou a respirar melhor.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure class="depoimento">
+            <svg class="estrelas" role="img" aria-label="Avaliação de 5 estrelas"><use href="#i-estrelas5"/></svg>
+            <blockquote>“A clínica dispõe de uma loja com muitos produtos, as meninas são bem simpáticas.”</blockquote>
+            <figcaption>Avaliação no Google</figcaption>
+          </figure>
+        </li>
+      </ul>
+      <div class="carrossel__controles">
+        <button class="carrossel__seta" type="button" data-anterior aria-label="Depoimento anterior"><svg aria-hidden="true"><use href="#i-seta-esq"/></svg></button>
+        <div class="carrossel__pontos" data-pontos aria-hidden="true"></div>
+        <button class="carrossel__seta" type="button" data-proximo aria-label="Próximo depoimento"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Horário e endereço (o mapa usa só o endereço, para o Google não exibir a nota da clínica) -->
+  <section class="secao" id="horarios">
+    <div class="container">
+      <div class="cabecalho" data-anima>
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#i-pata"/></svg>Venha nos visitar</p>
+        <h2>Horário e endereço</h2>
+      </div>
+
+      <div class="contato">
+        <div class="contato__info" data-anima>
+          <p class="aberto" data-aberto hidden>
+            <span class="status__ponto" aria-hidden="true"></span>
+            <span data-aberto-texto></span>
+          </p>
+
+          <table class="horarios">
+            <caption class="so-leitor">Horário de funcionamento</caption>
+            <tbody>
+              <tr data-dias="1,2,3,4,5"><th scope="row">Segunda a sexta</th><td>9h às 21h</td></tr>
+              <tr data-dias="6"><th scope="row">Sábado</th><td>9h às 19h</td></tr>
+              <tr data-dias="0"><th scope="row">Domingo</th><td>Fechado</td></tr>
+            </tbody>
+          </table>
+          <p class="contato__nota">Em feriados, confirme o horário pelo WhatsApp.</p>
+
+          <address class="endereco">
+            <svg aria-hidden="true"><use href="#i-pino"/></svg>
+            <span>R. Virgílio Martins de Oliveira, 405<br>Centro, Francisco Morato/SP</span>
+          </address>
+
+          <div class="contato__botoes">
+            <a class="btn btn--principal" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cheirinho%20Bom%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-whats"/></svg>
+              Chamar no WhatsApp
+            </a>
+            <a class="btn btn--secundario" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cl%C3%ADnica%20Veterin%C3%A1ria%20e%20Pet%20Shop%20Cheirinho%20Bom%2C%20R.%20Virg%C3%ADlio%20Martins%20de%20Oliveira%2C%20405%20-%20Centro%2C%20Francisco%20Morato%20-%20SP" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-rota"/></svg>
+              Como chegar
+            </a>
+          </div>
+        </div>
+
+        <div class="mapa" data-anima>
+          <iframe title="Mapa: Cheirinho Bom, R. Virgílio Martins de Oliveira, 405, Centro, Francisco Morato/SP" src="https://www.google.com/maps?q=R.%20Virg%C3%ADlio%20Martins%20de%20Oliveira%2C%20405%20-%20Centro%2C%20Francisco%20Morato%20-%20SP&amp;z=17&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 10. Rodapé -->
+<footer class="rodape">
+  <div class="container rodape__linha">
+    <div class="rodape__marca">
+      <picture>
+        <source type="image/webp" srcset="img/logo-cb.webp">
+        <img src="img/logo-cb.png" alt="Logo da Cheirinho Bom" width="168" height="201" loading="lazy" decoding="async">
+      </picture>
+      <p><strong>Clínica Veterinária e Pet Shop Cheirinho Bom</strong></p>
+    </div>
+    <ul class="rodape__dados">
+      <li>
+        <svg aria-hidden="true"><use href="#i-pino"/></svg>
+        <span>R. Virgílio Martins de Oliveira, 405 - Centro, Francisco Morato/SP</span>
+      </li>
+      <li>
+        <svg aria-hidden="true"><use href="#i-whats"/></svg>
+        <a href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cheirinho%20Bom%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp: (11) 95219-1883</a>
+      </li>
+      <li>
+        <svg aria-hidden="true"><use href="#i-relogio"/></svg>
+        <span>Segunda a sexta, 9h às 21h · Sábado, 9h às 19h</span>
+      </li>
+    </ul>
+  </div>
+  <p class="rodape__credito">Site desenvolvido por Lyle</p>
+</footer>
+
+<!-- Botão flutuante de WhatsApp -->
+<a class="flutuante" href="https://wa.me/5511952191883?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cheirinho%20Bom%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg aria-hidden="true"><use href="#i-whats"/></svg>
+</a>
+
+<!-- Seletor "Prévia": mostra as três decorações ao cliente -->
+<div class="previa" data-previa>
+  <div class="previa__opcoes" id="previa-opcoes" role="group" aria-label="Ver o site em outra época do ano" hidden>
+    <button type="button" data-tema-botao="natal">Natal</button>
+    <button type="button" data-tema-botao="ano-novo">Ano Novo</button>
+    <button type="button" data-tema-botao="normal">Normal</button>
+  </div>
+  <button class="previa__botao" type="button" aria-expanded="false" aria-controls="previa-opcoes">
+    Prévia<span data-previa-atual></span>
+  </button>
+</div>
+
+<!-- Foto ampliada -->
+<dialog class="ampliada" id="ampliada" aria-label="Foto ampliada">
+  <button class="ampliada__fechar" type="button" data-fechar aria-label="Fechar foto"><svg aria-hidden="true"><use href="#i-fechar"/></svg></button>
+  <button class="ampliada__seta ampliada__seta--ant" type="button" data-ant aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-seta-esq"/></svg></button>
+  <figure class="ampliada__figura">
+    <picture>
+      <source type="image/webp" data-fonte>
+      <img alt="" data-imagem>
+    </picture>
+    <figcaption><span data-legenda></span><span class="ampliada__contador" data-contador></span></figcaption>
+  </figure>
+  <button class="ampliada__seta ampliada__seta--prox" type="button" data-prox aria-label="Próxima foto"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
+</dialog>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
